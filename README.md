@@ -21,3 +21,5 @@ python replay.py
 ```
 
 The replay checks the manifest, runs the producer and independent audit in a temporary directory, and compares the two JSON outputs byte-for-byte. The producer and audit mathematical routines are preserved; private parent archive access and lineage checks were removed for this standalone distribution, and the corresponding provenance-only fields/counts were removed from the expected JSON. The original stage is REL-02-R42. The standalone companion is distributed under the MIT License; see LICENSE. The preprint itself is separately licensed CC BY 4.0.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24909065.svg)](https://doi.org/10.5281/zenodo.24909065)
