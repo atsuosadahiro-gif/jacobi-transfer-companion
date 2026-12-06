@@ -1,0 +1,27 @@
+{
+  "title": "REL-P1: Jacobi Transfer Recovery - Computational Companion",
+  "creators": [
+    {
+      "name": "Sadahiro, Atsuo",
+      "orcid": "0009-0007-0245-0426"
+    }
+  ],
+  "description": "Companion materials for the preprint Batch auxiliary information for Jacobi transfer recovery in vacuum plane waves.",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://hexagonmath.org/2612.00553v1",
+      "scheme": "url",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "keywords": [
+    "plane waves",
+    "Jacobi propagator",
+    "optimal recovery",
+    "mathematical physics"
+  ]
+}
